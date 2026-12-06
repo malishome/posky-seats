@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "(即時) 16:54:30",
+  "lastUpdated": "(即時) 16:54:49",
   "availableTables": 1,
   "details": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "name": "吧一",
-      "status": "available",
+      "status": "occupied",
       "row": 3,
       "col": 4
     },
@@ -52,7 +52,7 @@
     },
     {
       "name": "小矮藤桌",
-      "status": "occupied",
+      "status": "half-occupied",
       "row": 2,
       "col": 3
     }
