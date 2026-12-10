@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "(即時) 13:13:59",
+  "lastUpdated": "(即時) 13:14:18",
   "availableTables": 7,
   "details": [
     {
@@ -28,13 +28,13 @@
     },
     {
       "name": "吧一",
-      "status": "available",
+      "status": "occupied",
       "row": 3,
       "col": 4
     },
     {
       "name": "吧二",
-      "status": "occupied",
+      "status": "available",
       "row": 3,
       "col": 5
     },
