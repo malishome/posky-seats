@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "(即時) 15:16:08",
-  "availableTables": 2,
+  "lastUpdated": "(即時) 15:16:27",
+  "availableTables": 1,
   "details": [
     {
       "name": "大籐桌",
@@ -10,19 +10,19 @@
     },
     {
       "name": "馬栗圓桌",
-      "status": "available",
+      "status": "occupied",
       "row": 2,
       "col": 1
     },
     {
       "name": "小圓",
-      "status": "available",
+      "status": "occupied",
       "row": 2,
       "col": 2
     },
     {
       "name": "大方桌",
-      "status": "occupied",
+      "status": "available",
       "row": 1,
       "col": 3
     },
