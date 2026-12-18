@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "(即時) 13:53:31",
+  "lastUpdated": "(即時) 13:53:50",
   "availableTables": 4,
   "details": [
     {
       "name": "大籐桌",
-      "status": "available",
+      "status": "occupied",
       "row": 3,
       "col": 1
     },
@@ -52,7 +52,7 @@
     },
     {
       "name": "小矮藤桌",
-      "status": "occupied",
+      "status": "available",
       "row": 2,
       "col": 3
     }
