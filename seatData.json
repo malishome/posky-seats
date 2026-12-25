@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "(即時) 19:02:41",
+  "lastUpdated": "(即時) 19:02:59",
   "availableTables": 7,
   "details": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "name": "大方桌",
-      "status": "half-occupied",
+      "status": "available",
       "row": 1,
       "col": 3
     },
